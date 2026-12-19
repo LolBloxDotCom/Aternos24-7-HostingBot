@@ -1,13 +1,13 @@
 {
-  "name": "AFK Biryani BOT",
+  "name": "afkbot247",
   "bot-account": {
-    "username": "AFKbiryaniBOT",
-    "password": "",
+    "username": "afkbot247",
+    "password": "12345678910",
     "type": "offline"
   },
   "server": {
-    "ip": "BiryaniIsLecker.aternos.me",
-    "port": 56471,
+    "ip":"xqsmp.mcsh.gg",
+    "port": 25565,
     "version": "1.21.11",
     "try-creative": false
   },
